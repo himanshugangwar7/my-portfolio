@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himanshu Gangwar | Chemical Engineer & Tech Problem Solver</title>
+    <meta name="description" content="Portfolio of Himanshu Gangwar, a Chemical Engineer and Tech-Driven Problem Solver focusing on engineering logic and tech solutions.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">HG<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section reveal">
+            <div class="container hero-content">
+                <h1 class="hero-name">Himanshu Gangwar</h1>
+                <h2 class="hero-role">Chemical Engineer | Tech-Driven Problem Solver</h2>
+                <p class="hero-tagline">Engineering logic. Building tech-driven solutions.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <div class="social-links">
+                        <a href="https://github.com/himanshugangwar7" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/himanshu-gangwar7/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://instagram.com/himanshugangwar.hg/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section reveal">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>I am a Chemical Engineer with a passion for technology and data-driven solutions. I bridge the gap between process engineering and software logic to solve complex industrial problems efficiently.</p>
+                        <p>My interests lie at the intersection of process optimization, data analytics, and full-stack development. I thrive on building tools that simplify workflows and provide actionable insights.</p>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <i class="fas fa-flask"></i>
+                            <h3>Engineering</h3>
+                            <p>Process Design, Thermodynamics, Fluid Mechanics</p>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fas fa-code"></i>
+                            <h3>Technology</h3>
+                            <p>JavaScript, Python, Web Development, Data Science</p>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>Problem Solving</h3>
+                            <p>Logic, Optimization, Systems Thinking</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section reveal">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="filter-container">
+                    <input type="text" id="project-search" placeholder="Search projects by tech stack or name...">
+                </div>
+                <div class="projects-grid" id="projects-container">
+                    <!-- Project Cards will be injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="blog-section reveal">
+            <div class="container">
+                <h2 class="section-title">Latest Blog Posts</h2>
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <h3>Optimization in Chemical Engineering</h3>
+                        <p>Exploring how algorithmic approaches can revolutionize traditional process design...</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </article>
+                    <article class="blog-card">
+                        <h3>Bridging the Gap: Engineering & Coding</h3>
+                        <p>Why every modern engineer should learn at least one programming language...</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section reveal">
+            <div class="container">
+                <h2 class="section-title">Testimonials</h2>
+                <div class="testimonials-slider">
+                    <div class="testimonial-card">
+                        <p>"Himanshu's ability to approach engineering problems with a software developer's mindset is truly unique."</p>
+                        <h4>- Engineering Lead</h4>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Dedicated, logical, and tech-savvy. A great problem solver."</p>
+                        <h4>- Project Manager</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section reveal">
+            <div class="container">
+                <h2 class="section-title">Get in Touch</h2>
+                <div class="contact-container">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" required placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <div class="contact-socials">
+                        <h3>Follow Me</h3>
+                        <div class="social-links">
+                            <a href="https://instagram.com/himanshugangwar.hg/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                            <a href="https://github.com/himanshugangwar7" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="https://linkedin.com/in/himanshu-gangwar7/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Himanshu Gangwar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

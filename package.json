@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-workspace",
+  "version": "1.0.0",
+  "description": "Himanshu Gangwar's Personal Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve ./",
+    "dev": "serve ./ -l 3000"
+  },
+  "keywords": [],
+  "author": "Himanshu Gangwar",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
